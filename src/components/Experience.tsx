@@ -3,10 +3,12 @@
 import { useState } from "react";
 import { experience } from "@/data/experience";
 import { SectionHeading } from "./About";
+import ScreenshotGallery from "./ScreenshotGallery";
 
 export default function Experience() {
   const [activeId, setActiveId] = useState(experience[0]?.id);
-  const active = experience.find((entry) => entry.id === activeId) ?? experience[0];
+  const active =
+    experience.find((entry) => entry.id === activeId) ?? experience[0];
 
   if (!active) return null;
 
@@ -14,8 +16,8 @@ export default function Experience() {
     <section id="work" className="scroll-mt-24 py-16 lg:py-24">
       <SectionHeading index="02" title="Work" />
       <p className="mb-8 max-w-xl text-sm text-mist">
-        Professional and client engagements — real briefs, real
-        stakeholders, real deadlines.
+        Professional and client engagements — real briefs, real stakeholders,
+        real deadlines.
       </p>
 
       <div className="flex flex-col gap-6 sm:flex-row">
@@ -64,20 +66,29 @@ export default function Experience() {
               )}
             </span>
           </h3>
-          <p className="mt-1 font-mono text-xs text-mist">{active.period}</p>
+          <div className="mt-1 font-mono text-xs text-mist">
+            {active.period && (
+              <p className="mt-1 font-mono text-xs text-mist">
+                {active.period}
+              </p>
+            )}
+          </div>
           <p className="mt-4 max-w-lg text-sm text-paper">{active.summary}</p>
 
           <ul className="mt-4 space-y-2">
             {active.highlights.map((point) => (
-              <li
-                key={point}
-                className="flex gap-3 text-sm text-paper"
-              >
+              <li key={point} className="flex gap-3 text-sm text-paper">
                 <span className="mt-1 text-signal">▹</span>
                 <span>{point}</span>
               </li>
             ))}
           </ul>
+          {active.note && (
+            <p className="mt-4 text-xs italic text-mist">{active.note}</p>
+          )}
+          {active.screenshots && (
+            <ScreenshotGallery shots={active.screenshots} />
+          )}
 
           <ul className="mt-5 flex flex-wrap gap-x-3 gap-y-1">
             {active.tech.map((tech) => (

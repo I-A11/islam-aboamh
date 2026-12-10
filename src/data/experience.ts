@@ -31,7 +31,24 @@ export const experience: ExperienceEntry[] = [
       "Used Git and GitHub for version control, managing branches and pull requests in a collaborative environment.",
     ],
     tech: ["HTML", "CSS", "JavaScript", "React", "Next.js", "Git", "GitHub"],
-    // liveUrl: "https://btc.com.au/",
+    note: "Site no longer live (company has since closed). Screenshots show the original site.",
+    screenshots: [
+      {
+        src: "/work/btc/home-1.jpg",
+        alt: "BTC.com.au landing page hero section",
+        caption: "Hero and primary call to action",
+      },
+      {
+        src: "/work/btc/home-2.jpg",
+        alt: "BTC.com.au landing page features section",
+        caption: "Features section",
+      },
+      {
+        src: "/work/btc/home-3.jpg",
+        alt: "BTC.com.au landing page footer and contact",
+        caption: "Footer and contact",
+      },
+    ],
   },
   {
     id: "Angeline Psychology",

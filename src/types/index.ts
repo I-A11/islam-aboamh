@@ -1,3 +1,9 @@
+export interface Screenshot {
+  src: string;
+  alt: string;
+  caption: string;
+}
+
 export interface ExperienceEntry {
   id: string;
   role: string;
@@ -7,6 +13,8 @@ export interface ExperienceEntry {
   highlights: string[];
   tech: string[];
   liveUrl?: string;
+  note?: string;
+  screenshots?: Screenshot[];
 }
 
 export interface ProjectEntry {
