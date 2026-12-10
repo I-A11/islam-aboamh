@@ -15,20 +15,20 @@ export default function ScreenshotGallery({ shots }: { shots: Screenshot[] }) {
 
   return (
     <>
-      <ul className="mt-5 flex flex-wrap gap-3">
+      <ul className="mt-5 flex flex-wrap justify-center gap-3 sm:justify-start">
         {shots.map((s, i) => (
           <li key={s.src}>
             <button
               onClick={() => open(i)}
               aria-label={`View screenshot: ${s.caption}`}
-              className="overflow-hidden border border-ink-line hover:border-signal"
+              className="relative block h-32 w-52 overflow-hidden border border-ink-line hover:border-signal"
             >
               <Image
                 src={s.src}
                 alt={s.alt}
-                width={200}
-                height={125}
-                className="h-auto w-[200px]"
+                fill
+                sizes="208px"
+                className="object-cover object-top"
               />
             </button>
           </li>
@@ -45,9 +45,11 @@ export default function ScreenshotGallery({ shots }: { shots: Screenshot[] }) {
           alt={shots[active].alt}
           width={1600}
           height={1000}
-          className="h-auto w-full"
+          className="mx-auto h-auto max-h-[80vh] w-auto object-contain"
         />
-        <p className="mt-2 text-sm text-paper">{shots[active].caption}</p>
+        <p className="mt-2 text-center text-sm text-paper">
+          {shots[active].caption}
+        </p>
       </dialog>
     </>
   );
