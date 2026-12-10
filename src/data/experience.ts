@@ -60,7 +60,7 @@ export const experience: ExperienceEntry[] = [
       "Delivered a cost-effective alternative to a fully custom e-commerce solution.",
     ],
     tech: ["WordPress", "WooCommerce", "Hostinger", "SEO", "E-commerce"],
-    // liveUrl: "https://petalsblooms.com.au/",
+    liveUrl: "https://khaki-octopus-929052.hostingersite.com/",
   },
   {
     id: "The Compounding Warehouse",

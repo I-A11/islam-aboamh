@@ -17,9 +17,10 @@ export default function About() {
       <SectionHeading index="01" title="About" />
       <div className="max-w-xl space-y-4 text-paper">
         <p>
-          I&apos;m a frontend developer with around four years of production
-          experience, currently splitting my time between contract client work
-          and actively interviewing for frontend roles in the Australian market.
+          I&apos;m a frontend developer with 2.5+ years of in-house and agency
+          experience, plus freelance work delivering production websites for
+          Australian clients since 2022. I'm currently open to frontend roles,
+          alongside contract client work.
         </p>
         <p>
           I enjoy building interfaces that work well in the real world, not just

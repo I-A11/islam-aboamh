@@ -9,9 +9,9 @@ export default function Footer() {
         Get in touch
       </h2>
       <p className="mt-4 max-w-md text-sm leading-relaxed text-mist">
-        I&apos;m currently open to mid-level frontend roles and new freelance
-        projects. If you have an opportunity, a question, or just want to say
-        hi, my inbox is open.
+        I&apos;m currently open to frontend roles and new freelance projects. If
+        you have an opportunity, a question, or just want to say hello, my inbox
+        is open.
       </p>
       <a
         href="mailto:hello@islamaboamh.com"
