@@ -2,6 +2,38 @@ import { ExperienceEntry } from "@/types";
 
 export const experience: ExperienceEntry[] = [
   {
+    id: "The Compounding Warehouse",
+    role: "Frontend Developer",
+    organisation: "The Compounding Warehouse",
+    period: "Jan 2024 – Jul 2025",
+    summary:
+      "Frontend development for a production web application serving thousands of users monthly, with a focus on reusable components, responsive interfaces, and reliable delivery.",
+    highlights: [
+      "Built and maintained responsive production interfaces using React, Next.js, and Tailwind CSS.",
+      "Developed reusable UI components that improved consistency and reduced new page development time by approximately 30%.",
+      "Collaborated with designers in an Agile environment to deliver features from design handoff through to production.",
+      "Resolved UI and cross-browser issues while contributing to code reviews and testing practices.",
+    ],
+    tech: ["React", "Next.js", "Tailwind CSS", "JavaScript", "Git", "GitHub"],
+    liveUrl: "https://thecompoundingwarehouse.com.au/",
+  },
+  {
+    id: "BTC.com.au",
+    role: "Junior Frontend Developer",
+    organisation: "BTC.com.au",
+    period: "Oct 2021 – Jul 2022",
+    summary:
+      "Frontend development focused on translating designs into responsive, pixel-accurate web interfaces while working collaboratively within an Agile development team.",
+    highlights: [
+      "Converted Figma designs into responsive web pages using HTML, CSS, JavaScript, React, and Next.js.",
+      "Collaborated with the development team throughout sprint planning, daily standups, and retrospectives.",
+      "Participated in peer code reviews and implemented feedback to improve code quality and development practices.",
+      "Used Git and GitHub for version control, managing branches and pull requests in a collaborative environment.",
+    ],
+    tech: ["HTML", "CSS", "JavaScript", "React", "Next.js", "Git", "GitHub"],
+    // liveUrl: "https://btc.com.au/",
+  },
+  {
     id: "Angeline Psychology",
     role: "Freelance Frontend Developer",
     organisation: "Angeline Psychology",
@@ -61,37 +93,5 @@ export const experience: ExperienceEntry[] = [
     ],
     tech: ["WordPress", "WooCommerce", "Hostinger", "SEO", "E-commerce"],
     liveUrl: "https://khaki-octopus-929052.hostingersite.com/",
-  },
-  {
-    id: "The Compounding Warehouse",
-    role: "Frontend Developer",
-    organisation: "The Compounding Warehouse",
-    period: "Jan 2024 – Jul 2025",
-    summary:
-      "Frontend development for a production web application serving thousands of users monthly, with a focus on reusable components, responsive interfaces, and reliable delivery.",
-    highlights: [
-      "Built and maintained responsive production interfaces using React, Next.js, and Tailwind CSS.",
-      "Developed reusable UI components that improved consistency and reduced new page development time by approximately 30%.",
-      "Collaborated with designers in an Agile environment to deliver features from design handoff through to production.",
-      "Resolved UI and cross-browser issues while contributing to code reviews and testing practices.",
-    ],
-    tech: ["React", "Next.js", "Tailwind CSS", "JavaScript", "Git", "GitHub"],
-    liveUrl: "https://thecompoundingwarehouse.com.au/",
-  },
-  {
-    id: "BTC.com.au",
-    role: "Junior Frontend Developer",
-    organisation: "BTC.com.au",
-    period: "Oct 2021 – Jul 2022",
-    summary:
-      "Frontend development focused on translating designs into responsive, pixel-accurate web interfaces while working collaboratively within an Agile development team.",
-    highlights: [
-      "Converted Figma designs into responsive web pages using HTML, CSS, JavaScript, React, and Next.js.",
-      "Collaborated with the development team throughout sprint planning, daily standups, and retrospectives.",
-      "Participated in peer code reviews and implemented feedback to improve code quality and development practices.",
-      "Used Git and GitHub for version control, managing branches and pull requests in a collaborative environment.",
-    ],
-    tech: ["HTML", "CSS", "JavaScript", "React", "Next.js", "Git", "GitHub"],
-    // liveUrl: "https://btc.com.au/",
   },
 ];
