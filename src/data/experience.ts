@@ -51,6 +51,21 @@ export const experience: ExperienceEntry[] = [
     ],
   },
   {
+    id: "Fintacs Tax",
+    role: "Freelance Frontend Developer",
+    organisation: "Fintacs Tax",
+    period: "",
+    summary:
+      "End-to-end website build for a professional tax and accounting business, focused on creating a modern, responsive online presence while delivering a website that is easy for the client to manage and maintain.",
+    highlights: [
+      "Built a modern, responsive website using Next.js, JavaScript, and CSS Modules, tailored to the needs of a professional tax and accounting business.",
+
+      "Configured the domain and website deployment for fintacstax.com.au and ensured the site was ready for the client’s ongoing use.",
+    ],
+    tech: ["Next.js", "JavaScript", "CSS Modules", "Responsive Design"],
+    liveUrl: "https://fintacstax.com.au/",
+  },
+  {
     id: "Angeline Psychology",
     role: "Freelance Frontend Developer",
     organisation: "Angeline Psychology",
@@ -66,21 +81,6 @@ export const experience: ExperienceEntry[] = [
     liveUrl: "https://angelinedalmau.com",
   },
 
-  {
-    id: "Fintacs Tax",
-    role: "Freelance Frontend Developer",
-    organisation: "Fintacs Tax",
-    period: "",
-    summary:
-      "End-to-end website build for a professional tax and accounting business, focused on creating a modern, responsive online presence while delivering a website that is easy for the client to manage and maintain.",
-    highlights: [
-      "Built a modern, responsive website using Next.js, JavaScript, and CSS Modules, tailored to the needs of a professional tax and accounting business.",
-
-      "Configured the domain and website deployment for fintacstax.com.au and ensured the site was ready for the client’s ongoing use.",
-    ],
-    tech: ["Next.js", "JavaScript", "CSS Modules", "Responsive Design"],
-    liveUrl: "https://fintacstax.com.au/",
-  },
   {
     id: "CorePlex Business Advisory",
     role: "Freelance Frontend Developer",
