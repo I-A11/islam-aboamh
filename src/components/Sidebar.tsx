@@ -9,7 +9,7 @@ const navItems = [
 const socials = [
   { label: "GitHub", href: "https://github.com/I-A11" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/islam-aboamh/" },
-  { label: "Email", href: "mailto:d.islam1983@gmail.com" },
+  { label: "Email", href: "mailto:hello@islamaboamh.com" },
 ];
 
 export default function Sidebar() {
